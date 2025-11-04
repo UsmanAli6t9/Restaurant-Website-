@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/UsmanAli6t9/Restaurant-Website-.git/static/css/main.c6461c42.css",
+    "main.js": "/UsmanAli6t9/Restaurant-Website-.git/static/js/main.c1ce2afd.js",
+    "static/media/home-banner-image.png": "/UsmanAli6t9/Restaurant-Website-.git/static/media/home-banner-image.a41849b23e5c36d66717.png",
+    "static/media/about-background-image.png": "/UsmanAli6t9/Restaurant-Website-.git/static/media/about-background-image.d0e45280dd69dec26ee6.png",
+    "static/media/home-banner-background.png": "/UsmanAli6t9/Restaurant-Website-.git/static/media/home-banner-background.585600da7ff85661555e.png",
+    "static/media/Logo.svg": "/UsmanAli6t9/Restaurant-Website-.git/static/media/Logo.e04f4319ea0059a833b1ca8d03810b60.svg",
+    "index.html": "/UsmanAli6t9/Restaurant-Website-.git/index.html",
+    "main.c6461c42.css.map": "/UsmanAli6t9/Restaurant-Website-.git/static/css/main.c6461c42.css.map",
+    "main.c1ce2afd.js.map": "/UsmanAli6t9/Restaurant-Website-.git/static/js/main.c1ce2afd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c6461c42.css",
+    "static/js/main.c1ce2afd.js"
+  ]
+}
